@@ -11,8 +11,8 @@
 button{font:inherit;cursor:pointer;border:0}button:disabled{opacity:.42;cursor:not-allowed}
 .app{max-width:1120px;margin:auto;min-height:100vh;background:var(--cream);box-shadow:0 0 40px #26392b20}
 .top{background:linear-gradient(120deg,#15382f,#285b47);color:#fff;padding:18px 22px 22px;position:relative;overflow:hidden}
-.top:after{content:"";position:absolute;right:-30px;top:-75px;width:240px;height:240px;border:1px solid #ffffff25;border-radius:50%;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff08}
-.brand{font-family:Georgia,serif;font-size:26px;letter-spacing:.3px}.brand span{color:#e5c779}.sub{color:#d8e5d9;font-size:12px;margin-top:3px}
+.top:after{content:"";position:absolute;pointer-events:none;right:-30px;top:-75px;width:240px;height:240px;border:1px solid #ffffff25;border-radius:50%;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff08}
+.top>.row{position:relative;z-index:1}.brand{font-family:Georgia,serif;font-size:26px;letter-spacing:.3px}.brand span{color:#e5c779}.sub{color:#d8e5d9;font-size:12px;margin-top:3px}
 .stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.pill{background:#ffffff18;border:1px solid #ffffff25;padding:7px 11px;border-radius:30px;font-size:13px}
 .nav{display:flex;gap:7px;padding:12px 16px;background:#fffaf0;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .nav button{flex:1;background:transparent;color:var(--muted);padding:10px 6px;border-radius:12px;font-size:13px;font-weight:700}
@@ -28,7 +28,7 @@ h1,h2,h3{font-family:Georgia,serif;margin:0 0 9px;color:var(--green)}h1{font-siz
 .area{border-radius:15px;overflow:hidden;background:#e3e7d8;border:1px solid #d5dccd}.area .art{height:132px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:36px;background:linear-gradient(180deg,#b8c8a9 0%,#dce2c6 58%,#a7b99b 100%);transition:filter .45s,background .6s}.scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .5s,filter .5s}.scene .main{font-size:48px;filter:drop-shadow(0 4px 3px #344c3440);z-index:2}.scene .detail{font-size:25px;align-self:flex-end;margin-bottom:17px;filter:drop-shadow(0 2px 2px #344c3440)}.scene .ground{position:absolute;bottom:-12px;left:-5%;width:110%;height:38%;border-radius:50% 50% 0 0;background:#819d70;opacity:.5}.area .art.stage-0 .scene{filter:grayscale(.8) brightness(.78)}.area .art.stage-1{background:linear-gradient(180deg,#b9c9ae,#c6c7a6)}.area .art.stage-2{background:linear-gradient(180deg,#a8c9bd,#c8d8ae)}.area .art.stage-3{background:linear-gradient(180deg,#a5d1bd,#e2d5a5)}.area .art.stage-4{background:linear-gradient(180deg,#8ec8a2,#f0d99b)}.area .art.stage-4 .scene{animation:gardenGlow 3s ease-in-out infinite alternate}.sparkle{position:absolute;inset:8px;pointer-events:none;opacity:0;transition:opacity .4s}.area.restored .sparkle{opacity:1}.sparkle:before,.sparkle:after{content:'✦';position:absolute;color:#fff4b0;text-shadow:0 0 8px #fff;font-size:18px;animation:twinkle 2s infinite alternate}.sparkle:before{top:12px;left:18%}.sparkle:after{right:18%;bottom:23px;animation-delay:1s}@keyframes gardenGlow{from{transform:translateY(0)}to{transform:translateY(-3px)}}@keyframes twinkle{from{opacity:.3;transform:scale(.7)}to{opacity:1;transform:scale(1.2)}}.area.restored .art{filter:saturate(1.35);background:linear-gradient(145deg,#6eaa82,#e6d9a8);text-shadow:0 3px 9px #fff8}.area.restored{border-color:#9bb98e;box-shadow:0 0 0 2px #c5d9bb inset}.area:nth-child(2) .art{background:linear-gradient(145deg,#9bbab0,#d9e3ce)}.area:nth-child(3) .art{background:linear-gradient(145deg,#d9c5a1,#a9b99b)}.area:nth-child(4) .art{background:linear-gradient(145deg,#b9a7a0,#e7d4cb)}.area .info{padding:10px}.progress{height:7px;background:#dfe4d9;border-radius:10px;overflow:hidden;margin:8px 0}.progress i{display:block;height:100%;background:#60916b;width:20%}
 .board-wrap{background:linear-gradient(145deg,#d4e0ca,#a8bea5);border:7px solid #8c6841;border-radius:15px;padding:8px;box-shadow:inset 0 0 0 2px #e6d2a8,0 7px 18px #253c2c20}
 .board{position:relative;width:100%;aspect-ratio:8/8.7;display:block;overflow:visible}
-.tile{position:absolute;width:12%;height:11%;min-width:0;border-radius:7px;background:linear-gradient(145deg,#fffefb 0%,#f4eedf 48%,#ddd1b7 100%);border:1px solid #bcae91;box-shadow:0 3px 0 #b6a78b,0 5px 8px #29433135,inset 1px 1px 0 #fff;color:#254438;font-size:clamp(16px,4vw,27px);display:grid;place-items:center;position:relative;text-shadow:0 1px 0 white;transition:transform .12s,box-shadow .12s}.tile:not(:disabled):active{transform:translateY(2px);box-shadow:0 1px 0 #b6a78b,0 2px 4px #29433125}.tile:before{content:"";position:absolute;inset:3px;border:1px solid #ffffff90;border-radius:4px;pointer-events:none}
+.tile{position:absolute;width:12%;height:11%;min-width:0;border-radius:7px;background:linear-gradient(145deg,#fffefb 0%,#f4eedf 48%,#ddd1b7 100%);border:1px solid #bcae91;box-shadow:0 3px 0 #b6a78b,0 5px 8px #29433135,inset 1px 1px 0 #fff;color:#254438;font-size:clamp(16px,4vw,27px);display:grid;place-items:center;text-shadow:0 1px 0 white;transition:transform .12s,box-shadow .12s}.tile:not(:disabled):active{transform:translateY(2px);box-shadow:0 1px 0 #b6a78b,0 2px 4px #29433125}.tile:before{content:"";position:absolute;inset:3px;border:1px solid #ffffff90;border-radius:4px;pointer-events:none}
 .tile:disabled{opacity:.25;filter:grayscale(1)}.tile.selected{outline:3px solid #d3a43e;background:#fff2c5;transform:translateY(-2px)}.tile.hinted{outline:3px solid #70a978}
 .game-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px}.game-actions button{font-size:11px;padding:10px 4px;line-height:1.3}
 .toast{min-height:23px;color:#456c4f;font-size:13px;margin:9px 0}
@@ -37,6 +37,7 @@ h1,h2,h3{font-family:Georgia,serif;margin:0 0 9px;color:var(--green)}h1{font-siz
 .footer{text-align:center;padding:18px;color:#8a948a;font-size:11px}
 input{padding:10px;border:1px solid var(--line);border-radius:10px;background:#fffaf0;color:var(--ink);max-width:100%}
 .devgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.metric{background:#edf1e8;padding:12px;border-radius:13px}.metric b{font-size:22px;color:var(--green);display:block}
+.language-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}.language-options button{padding:14px 10px;border:1px solid var(--line);border-radius:13px;background:#edf1e8;color:var(--green);font-weight:800;font-size:15px}.language-options button:active{transform:scale(.98)}.language-note{font-size:12px;color:var(--muted);margin-top:12px}
 .modal{position:fixed;inset:0;background:#10251ed9;display:none;place-items:center;padding:18px;z-index:20}.modal.show{display:grid}.modalbox{background:var(--paper);border-radius:18px;padding:22px;max-width:430px;width:100%;text-align:center}.rewardbox{background:radial-gradient(circle at 50% 0%,#fff5cf 0,#fffaf0 48%);border:1px solid #e8d59c;box-shadow:0 18px 55px #081c1680}.reward-burst{font-size:54px;animation:rewardPop .7s cubic-bezier(.2,1.4,.4,1) both}.reward-coins{font-family:Georgia,serif;font-size:30px;font-weight:800;color:#9a712d;margin:8px 0}.reward-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.reward-stat{background:#edf1e8;border-radius:12px;padding:10px 5px}.reward-stat b{display:block;font-size:20px;color:var(--green)}.reward-stat span{font-size:11px;color:var(--muted)}.daily-day{background:#edf1e8;border:1px solid #dfe5d8;border-radius:10px;padding:8px 2px;font-size:11px;text-align:center}.daily-day b{display:block;font-size:15px;color:var(--green)}.daily-day.done{background:#dcebd7;border-color:#a9c59e}.daily-day.today{outline:2px solid #bd9140}.reward-story{background:#f4ead1;border:1px solid #e8d8ae;border-radius:12px;padding:12px;text-align:left;margin:12px 0}@keyframes rewardPop{0%{transform:scale(.3) rotate(-18deg);opacity:0}70%{transform:scale(1.15) rotate(5deg)}100%{transform:scale(1);opacity:1}}
 @media(min-width:700px){main{padding:25px 30px}.garden{grid-template-columns:repeat(4,1fr)}.tile{border-radius:10px}.hero{min-height:260px}}
 </style>
@@ -105,6 +106,22 @@ input{padding:10px;border:1px solid var(--line);border-radius:10px;background:#f
 </section>
 </main><div class="footer">MAHJONG GARDEN · JÁTSZHATÓ PROTOTÍPUS · NEM VALÓDI VÁSÁRLÁSI FELÜLET</div>
 </div>
+<div class="modal" id="languageModal" role="dialog" aria-modal="true" aria-labelledby="languageTitle">
+ <div class="modalbox">
+  <div style="font-size:42px">🌸</div>
+  <h2 id="languageTitle">Milyen nyelven szeretnél játszani?</h2>
+  <p id="languageIntro">Válaszd ki a játék nyelvét. Később bármikor megváltoztathatod.</p>
+  <div class="language-options">
+   <button type="button" onclick="chooseLanguage('hu')">🇭🇺 Magyar</button>
+   <button type="button" onclick="chooseLanguage('en')">🇬🇧 English</button>
+   <button type="button" onclick="chooseLanguage('de')">🇩🇪 Deutsch</button>
+   <button type="button" onclick="chooseLanguage('ro')">🇷🇴 Română</button>
+   <button type="button" onclick="chooseLanguage('es')">🇪🇸 Español</button>
+   <button type="button" onclick="chooseLanguage('fr')">🇫🇷 Français</button>
+  </div>
+  <div class="language-note" id="languageNote">A választásodat elmentjük ezen az eszközön.</div>
+ </div>
+</div>
 <div class="modal" id="modal"><div class="modalbox" id="modalbox"><div style="font-size:42px">🌸</div><h2 id="modaltitle">Demóüzenet</h2><p id="modaltext">Ez egy prototípus.</p><button class="btn" onclick="closeModal()">Rendben</button></div></div>
 
 <script>
@@ -116,9 +133,24 @@ const translations = {
  es:{subtitle:"El jardín chino olvidado · demostración jugable",nav:["🏡 Jardín","🀄 Jugar","🛍 Tienda","👑 VIP","🛠 Desarrollo"],homeTitle:"¡Despierta el jardín olvidado!",homeDesc:"Resuelve niveles de Mahjong, reúne estrellas y restaura la belleza de un antiguo jardín chino.",play:"Empezar a jugar →",garden:"Tu jardín",gardenDesc:"Cada nivel completado te acerca a la restauración.",gameTitle:"Nivel de Mahjong",gameDesc:"Encuentra parejas iguales de fichas libres.",remaining:"Fichas restantes:",pairs:"Parejas:",undo:"↶ Deshacer",hint:"💡 Pista",one:"✨ Quitar pareja",two:"🌟 Quitar dos",shopTitle:"Tienda del juego",vipTitle:"Mahjong Garden VIP",devTitle:"Panel de desarrollo",coffee:"Invita a un café a los desarrolladores",daily:"🌞 Reto diario",startMsg:"¡Elige dos fichas libres iguales!",energy:"Energía",coins:"Monedas",stars:"Estrellas",free:"Gratis",restore:"Restaurar",restored:"Restaurado ✓",noEnergy:"Te has quedado sin energía",waitEnergy:"Espera a que se recargue o mira un vídeo opcional con recompensa.",match:"¡Buena pareja!",wrong:"Las fichas no coinciden.",complete:"¡Nivel completado! 🌸",completeMsg:"¡Bien hecho! +80 monedas y +1 estrella.",noUndo:"No hay ningún movimiento que deshacer.",tip:"Pista: las dos fichas resaltadas forman una pareja.",lowCoins:"No tienes suficientes monedas",purchase:"Demo – sin pago real",purchaseMsg:"En la versión final aparecería la ventana segura de compras de Apple.",reward:"¡Recompensa añadida!",rewardEnergy:"Has recibido +3 de energía en esta demo.",rewardCoins:"Has recibido +100 monedas en esta demo.",devNote:"Las compras y recompensas publicitarias están simuladas; no se realiza ningún pago real."},
  fr:{subtitle:"Le jardin chinois oublié · démo jouable",nav:["🏡 Jardin","🀄 Jouer","🛍 Boutique","👑 VIP","🛠 Développeur"],homeTitle:"Réveillez le jardin oublié !",homeDesc:"Résolvez des niveaux de Mahjong, gagnez des étoiles et restaurez la beauté d'un ancien jardin chinois.",play:"Commencer →",garden:"Votre jardin",gardenDesc:"Chaque niveau terminé vous rapproche de la restauration.",gameTitle:"Niveau de Mahjong",gameDesc:"Trouvez des paires identiques de tuiles libres.",remaining:"Tuiles restantes :",pairs:"Paires :",undo:"↶ Annuler",hint:"💡 Indice",one:"✨ Retirer une paire",two:"🌟 Retirer deux paires",shopTitle:"Boutique du jeu",vipTitle:"Mahjong Garden VIP",devTitle:"Tableau développeur",coffee:"Offrir un café aux développeurs",daily:"🌞 Défi quotidien",startMsg:"Choisissez deux tuiles libres identiques !",energy:"Énergie",coins:"Pièces",stars:"Étoiles",free:"Gratuit",restore:"Restaurer",restored:"Restauré ✓",noEnergy:"Vous n'avez plus d'énergie",waitEnergy:"Attendez la recharge automatique ou regardez une vidéo facultative avec récompense.",match:"Bonne paire !",wrong:"Ces tuiles ne correspondent pas.",complete:"Niveau terminé ! 🌸",completeMsg:"Bravo ! +80 pièces et +1 étoile.",noUndo:"Aucun coup à annuler.",tip:"Indice : les deux tuiles surlignées forment une paire.",lowCoins:"Pas assez de pièces",purchase:"Démo – aucun paiement réel",purchaseMsg:"Dans la version finale, la fenêtre sécurisée d'achat Apple apparaîtra.",reward:"Récompense ajoutée !",rewardEnergy:"Vous avez reçu +3 énergie dans cette démo.",rewardCoins:"Vous avez reçu +100 pièces dans cette démo.",devNote:"Les achats et récompenses publicitaires sont simulés ; aucun paiement réel n'est effectué."}
 };
-let currentLang=localStorage.getItem('mahjongGardenLang')||'hu';
+let currentLang='hu';
 function tr(k){return (translations[currentLang]||translations.hu)[k]||translations.hu[k]||k}
-function setLanguage(lang){currentLang=translations[lang]?lang:'hu';try{localStorage.setItem('mahjongGardenLang',currentLang)}catch(e){}document.documentElement.lang=currentLang;const selector=$('language');if(selector)selector.value=currentLang;applyLanguage()}
+function setLanguage(lang){
+ currentLang=translations[lang]?lang:'hu';
+ try{localStorage.setItem('mahjongGardenLang',currentLang);localStorage.setItem('mahjongGardenLanguageChosen','1')}catch(e){}
+ document.documentElement.lang=currentLang;
+ const selector=$('language');if(selector)selector.value=currentLang;
+ applyLanguage();
+}
+function chooseLanguage(lang){setLanguage(lang);$('languageModal').classList.remove('show')}
+function initLanguage(){
+ let saved='';try{saved=localStorage.getItem('mahjongGardenLang')||''}catch(e){}
+ currentLang=translations[saved]?saved:'hu';document.documentElement.lang=currentLang;
+ const selector=$('language');if(selector)selector.value=currentLang;
+ applyLanguage();
+ let chosen='';try{chosen=localStorage.getItem('mahjongGardenLanguageChosen')||''}catch(e){}
+ if(chosen!=='1')$('languageModal').classList.add('show');
+}
 function applyLanguage(){
  const t=translations[currentLang];
  $('subtitle').textContent=t.subtitle;
@@ -223,6 +255,6 @@ function claimDailyReward(){
  $('modalbox').className='modalbox rewardbox';$('modalbox').innerHTML=`<div class="reward-burst">🎁🌸</div><h2>Napi ajándék átvéve!</h2><div class="reward-coins">🪙 +${amount} érme</div><p>${state.daily.streak}. nap a jutalomsorozatban. Holnap újabb ajándék vár vissza a kertbe!</p><button class="btn gold" onclick="closeModal()">Köszönöm!</button>`;$('modal').classList.add('show');
 }
 function resetDemo(){if(confirm('Biztosan visszaállítod a demót?')){localStorage.removeItem('mahjongGardenDemo');state={coins:850,energy:12,energyAt:Date.now(),stars:0,level:1,vip:false,board:[],selected:null,history:[],garden:{p1:0,p2:0,p3:0,p4:0},pairs:0,mistakes:0,boardCompleted:false,daily:{lastClaim:'',streak:0}};updateStats();newBoard(false);show('home')}}
-load();if(!state.energyAt)state.energyAt=Date.now();tickEnergy();updateStats();setLanguage(currentLang);render();setInterval(tickEnergy,15000);if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{}));}
+load();if(!state.energyAt)state.energyAt=Date.now();tickEnergy();updateStats();initLanguage();render();setInterval(tickEnergy,15000);if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{}));}
 </script>
 </body></html>
