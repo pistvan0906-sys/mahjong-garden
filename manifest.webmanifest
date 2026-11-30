@@ -1,0 +1,27 @@
+{
+  "id": ".",
+  "name": "Mahjong Garden – Az elfeledett kínai kert",
+  "short_name": "Mahjong Garden",
+  "description": "Pihenj, játssz Mahjongot, és építsd újjá az elfeledett kínai kertet.",
+  "lang": "hu",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f0df",
+  "theme_color": "#183c32",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
