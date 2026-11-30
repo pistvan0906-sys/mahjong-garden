@@ -1,5 +1,5 @@
-/* Mahjong Garden PWA service worker – v4 */
-const CACHE_NAME = 'mahjong-garden-v4';
+/* Mahjong Garden PWA service worker – v6 */
+const CACHE_NAME = 'mahjong-garden-v6';
 const APP_FILES = ['./', './index.html', './mahjong_garden_demo.html', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
